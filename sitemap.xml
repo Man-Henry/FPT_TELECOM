@@ -198,7 +198,7 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- Dynamic News & Promotion Articles (35 indexable articles) -->
+  <!-- Dynamic News & Promotion Articles (36 indexable articles) -->
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/app-asia-ho-chi-minh-city-open-2026-khoi-tranh-phat-song-truc-tiep-va-doc-quyen-tren-fpt-play.html</loc>
     <lastmod>2026-12-08</lastmod>
@@ -327,6 +327,12 @@
   </url>
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/fpt-telecom-dong-hanh-cung-vibrant-ho-chi-minh-city-2026-uu-dai-30-cuoc-tang-ma-giam-50-fpt-play.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fpttelecomvn.click/pages/posts/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-dua-internet-ve-tinh-den-doanh-nghiep-viet-nam.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
