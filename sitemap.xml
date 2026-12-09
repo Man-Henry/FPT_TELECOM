@@ -198,7 +198,7 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- Dynamic News & Promotion Articles (36 indexable articles) -->
+  <!-- Dynamic News & Promotion Articles (37 indexable articles) -->
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/app-asia-ho-chi-minh-city-open-2026-khoi-tranh-phat-song-truc-tiep-va-doc-quyen-tren-fpt-play.html</loc>
     <lastmod>2026-12-09</lastmod>
@@ -387,6 +387,12 @@
   </url>
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/nhan-evoucher-giam-den-50-khi-mua-sim-fpt.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fpttelecomvn.click/pages/posts/phim-luat-tiep-tuc-phu-song-fpt-play-4-cai-ten-giu-nhiet-trong-nam-2026.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
